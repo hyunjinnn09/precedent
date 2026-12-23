@@ -1,0 +1,24 @@
+{
+  "name": "precedent",
+  "version": "1.0.0",
+  "description": "Precedent: remembers your team's decisions and warns before they are decided again. A Forge app for Jira, Confluence and Rovo.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/kvs": "^2.1.4",
+    "@forge/react": "^12.6.1",
+    "@forge/resolver": "^2.0.2",
+    "@forge/teamwork-graph": "^5.5.0",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "react-test-renderer": "^18.3.1",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
+  }
+}

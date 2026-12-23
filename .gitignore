@@ -1,0 +1,30 @@
+# Dependencies. On this machine node_modules is a junction to
+# C:\Users\world\precedent-deps\node_modules (the E: drive is nearly full).
+node_modules
+
+# Local Forge CLI files. The CLI keeps credentials in the operating system's
+# keychain, not in the project, but ignore these in case a tool writes them here.
+.forge/
+.forge-env
+forge-debug.log
+
+# Environment files and secrets: never commit them.
+.env
+.env.*
+*.pem
+
+# Logs and test output
+*.log
+npm-debug.log*
+coverage/
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+*.swp
+
+HANDOVER.md
+AGENTS.md
+opencode.json
+.AI/
+.kiro/
